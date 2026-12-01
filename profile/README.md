@@ -1,0 +1,73 @@
+Keymnt
+Building analytics software around dimensions, not tables.
+
+Keymnt is the creator of DataPilot, a Multi‑Axis OLAP platform designed for multidimensional analysis, enterprise reporting, dashboards, presentations, and context‑aware AI.
+
+Traditional analytics systems are often built on rows, columns, and isolated reports.
+
+DataPilot is built on:
+
+Multi‑Axis Hypercube
+Composite Axis
+Measure As Dimension
+Analysis Context
+Our goal is to help organizations build reusable analytical models that can power dashboards, reports, presentations, and AI experiences from a shared business context.
+
+DataPilot
+Built For Dimensions, Not Tables
+
+DataPilot provides:
+
+Multi‑Axis OLAP Analytics
+Interactive Dashboards
+Enterprise Reporting
+Analytical Storytelling & Slides
+Context‑Aware AI Copilot
+License & Release Management
+Integrated Support Workflows
+Learn more:
+
+🌐 Website
+https://www.keymnt.com
+
+📥 Downloads
+https://www.keymnt.com/downloads
+
+🔐 Portal
+https://portal.keymnt.com
+
+Core Concepts
+Multi‑Axis Hypercube
+Analyze data across multiple dimensions simultaneously instead of being restricted to rows and columns.
+
+Composite Axis
+Combine multiple dimensions into reusable analytical perspectives.
+
+Measure As Dimension
+Treat measures as analytical dimensions rather than fixed reporting elements.
+
+Analysis Context
+Define analytical structures once and reuse them across dashboards, reports, slides, and AI workflows.
+
+Current Focus
+We are currently focused on:
+
+Analytics Architecture
+Multi‑Dimensional Modeling
+Reporting Systems
+Dashboard Experiences
+Enterprise Productivity Tools
+Context‑Aware AI
+Support
+General Support
+📧 support@keymnt.com
+
+Official Website
+🌐 https://www.keymnt.com
+
+Philosophy
+Everything Is Dimension.
+
+We believe analytical systems should be built around business dimensions and reusable context, not around isolated reports and fixed layouts.
+
+© Keymnt
